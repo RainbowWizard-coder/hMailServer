@@ -27,6 +27,6 @@
 #       --output-file build/requirements-dev.txt build/requirements-dev.in
 #
 # then put this file's three header lines back at the top of the output.
-PyYAML==6.0.3
+PyYAML==6.0.4
 jsonschema==4.26.0
-playwright==1.64.0
+playwright==1.65.2
