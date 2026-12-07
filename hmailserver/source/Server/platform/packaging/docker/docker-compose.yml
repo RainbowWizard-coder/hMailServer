@@ -52,7 +52,7 @@ services:
     # each start ("Error: in 18+ ..." in `docker compose logs db`), and the server
     # waits for it, 16's data left as it was. hmailserver/docs/ContainerImage.md,
     # "Updates", moves the database to 18: a dump taken on 16, loaded into 18.
-    image: postgres:18@sha256:5a5a84b19854a9ffaa54082c166ff4ec27473a361e496e5ea167f298f2da9722
+    image: postgres:18@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
     restart: unless-stopped
     environment:
       POSTGRES_USER: hmailserver
