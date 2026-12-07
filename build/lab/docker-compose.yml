@@ -102,7 +102,7 @@ services:
   postgresql:
     <<: *db
     profiles: [postgresql]
-    image: postgres:17@sha256:d74eeac9a635390a49bc21bd49fccd973de707e2a53a76ac49b552b8712ec46f
+    image: postgres:17@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${HMLAB_POSTGRES_PASSWORD:-}
@@ -118,7 +118,7 @@ services:
   mssql:
     <<: *db
     profiles: [mssql]
-    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:4402d880dd4c34bfa7d8705e56a86cd6c88da80a1f6bbbe741f999e76264a090
+    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:11927f5edc5122658e90b3a80ee36e8aef779310bf771415c1d89271859c73fd
     environment:
       # The Developer edition's licence terms, accepted for the lab: free for
       # development and testing, never for production.
