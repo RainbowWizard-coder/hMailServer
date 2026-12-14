@@ -82,7 +82,7 @@ services:
   mariadb:
     <<: *db
     profiles: [mariadb]
-    image: mariadb:11.8@sha256:88acb8b5f037e8462531db9359ee5725ddd374a271c1ae5f299402f44323ae78
+    image: mariadb:11.8@sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24
     environment:
       MARIADB_ROOT_PASSWORD: ${HMLAB_MARIADB_ROOT_PASSWORD:-}
       # A volume a former version made (11.4's, until 2 October 2026) has its system
@@ -102,7 +102,7 @@ services:
   postgresql:
     <<: *db
     profiles: [postgresql]
-    image: postgres:17@sha256:d74eeac9a635390a49bc21bd49fccd973de707e2a53a76ac49b552b8712ec46f
+    image: postgres:17@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${HMLAB_POSTGRES_PASSWORD:-}
@@ -118,7 +118,7 @@ services:
   mssql:
     <<: *db
     profiles: [mssql]
-    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:4402d880dd4c34bfa7d8705e56a86cd6c88da80a1f6bbbe741f999e76264a090
+    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:aa8b3d8c1fcfbc2613c30c9f47df4cdb83cca7d1af3793809be23d9268dc8aff
     environment:
       # The Developer edition's licence terms, accepted for the lab: free for
       # development and testing, never for production.
