@@ -118,7 +118,7 @@ services:
   mssql:
     <<: *db
     profiles: [mssql]
-    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:4402d880dd4c34bfa7d8705e56a86cd6c88da80a1f6bbbe741f999e76264a090
+    image: mcr.microsoft.com/mssql/server:2022-latest@sha256:aa8b3d8c1fcfbc2613c30c9f47df4cdb83cca7d1af3793809be23d9268dc8aff
     environment:
       # The Developer edition's licence terms, accepted for the lab: free for
       # development and testing, never for production.
@@ -217,7 +217,7 @@ services:
   # runs as vmail and binds nothing below 1024 (dovecot/hmlab.conf).
   dovecot:
     profiles: [peers]
-    image: dovecot/dovecot:2.4.5@sha256:c807be4fb5a97d9c3a90770569d3a6c4cbdcb36742ad41f90409cbd929166553
+    image: dovecot/dovecot:2.4.5@sha256:2564985c2ab4ed7e6390256ce6ecbe771c9a346241bc9e56f7d10585c7b51aa4
     restart: "no"
     hostname: imap.peer.test
     environment:
@@ -268,7 +268,7 @@ services:
 
   numbers-dovecot:
     profiles: [numbers]
-    image: dovecot/dovecot:2.4.5@sha256:c807be4fb5a97d9c3a90770569d3a6c4cbdcb36742ad41f90409cbd929166553
+    image: dovecot/dovecot:2.4.5@sha256:2564985c2ab4ed7e6390256ce6ecbe771c9a346241bc9e56f7d10585c7b51aa4
     restart: "no"
     hostname: imap.numbers.test
     environment:
